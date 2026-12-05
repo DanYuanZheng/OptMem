@@ -135,3 +135,6 @@ repo:
 | < 1M documents | Postgres FTS |
 | 1-100M, features needed | Elasticsearch |
 | Simple + fast setup | Meilisearch |
+
+
+Built with passion and caffeine.
